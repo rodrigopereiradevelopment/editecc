@@ -722,6 +722,7 @@ export default function EditorPage() {
                   <input
                     value={coverData.etec}
                     onChange={e => dispatchCover({ type: "SET_FIELD", field: "etec", value: e.target.value })}
+                    placeholder="Ex: ETEC Pedro Ferreira Alves"
                     style={{
                       width: "100%", marginTop: "3px", padding: "6px 10px",
                       background: "var(--bg-elevated)", border: "1px solid var(--border-color)", color: "var(--text-muted)",
@@ -734,6 +735,7 @@ export default function EditorPage() {
                   <input
                     value={coverData.curso}
                     onChange={e => dispatchCover({ type: "SET_FIELD", field: "curso", value: e.target.value })}
+                    placeholder="Ex: Desenvolvimento de Sistemas"
                     style={{
                       width: "100%", marginTop: "3px", padding: "6px 10px",
                       background: "var(--bg-elevated)", border: "1px solid var(--border-color)", color: "var(--text-muted)",
@@ -786,6 +788,7 @@ export default function EditorPage() {
                   <input
                     value={coverData.titulo}
                     onChange={e => dispatchCover({ type: "SET_FIELD", field: "titulo", value: e.target.value })}
+                    placeholder="TÍTULO DO TRABALHO"
                     style={{
                       width: "100%", marginTop: "3px", padding: "6px 10px",
                       background: "var(--bg-elevated)", border: "1px solid var(--border-color)", color: "var(--text-muted)",
@@ -798,6 +801,7 @@ export default function EditorPage() {
                   <input
                     value={coverData.subtitulo}
                     onChange={e => dispatchCover({ type: "SET_FIELD", field: "subtitulo", value: e.target.value })}
+                    placeholder="Subtítulo (opcional)"
                     style={{
                       width: "100%", marginTop: "3px", padding: "6px 10px",
                       background: "var(--bg-elevated)", border: "1px solid var(--border-color)", color: "var(--text-muted)",
@@ -810,6 +814,7 @@ export default function EditorPage() {
                   <input
                     value={coverData.orientador}
                     onChange={e => dispatchCover({ type: "SET_FIELD", field: "orientador", value: e.target.value })}
+                    placeholder="Nome do orientador"
                     style={{
                       width: "100%", marginTop: "3px", padding: "6px 10px",
                       background: "var(--bg-elevated)", border: "1px solid var(--border-color)", color: "var(--text-muted)",
@@ -822,6 +827,7 @@ export default function EditorPage() {
                   <input
                     value={coverData.local}
                     onChange={e => dispatchCover({ type: "SET_FIELD", field: "local", value: e.target.value })}
+                    placeholder="Ex: Mogi Mirim"
                     style={{
                       width: "100%", marginTop: "3px", padding: "6px 10px",
                       background: "var(--bg-elevated)", border: "1px solid var(--border-color)", color: "var(--text-muted)",
@@ -834,6 +840,7 @@ export default function EditorPage() {
                   <input
                     value={coverData.ano}
                     onChange={e => dispatchCover({ type: "SET_FIELD", field: "ano", value: e.target.value })}
+                    placeholder="Ex: 2024"
                     style={{
                       width: "100%", marginTop: "3px", padding: "6px 10px",
                       background: "var(--bg-elevated)", border: "1px solid var(--border-color)", color: "var(--text-muted)",
